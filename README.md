@@ -14,8 +14,8 @@
 
 Things I'm busy doing:
 
-- Running the [Code To Grow Foundation](codetogrow.org)
-- Studying at the [University of Chicago](uchicago.edu)
+- Running the [Code To Grow Foundation](https://www.codetogrow.org)
+- Studying at the [University of Chicago](https://www.uchicago.edu)
 - Procrastinating sending important emails
 
 
