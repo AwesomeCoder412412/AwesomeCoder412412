@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">I made this username when I was 12 and never looked back. Neither should you.<br><br>Things I'm doing right now:<br><br>I'm from California, but I'm currently studying at the University of Chicago.<br>
+<p align="left">I made this username when I was 12 and never looked back. Neither should you.<br><br>I'm from Manhattan Beach, California!<br>
 
 Things I'm busy doing:
 
