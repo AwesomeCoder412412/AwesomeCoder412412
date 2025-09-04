@@ -10,7 +10,14 @@
 
 ###
 
-<p align="left">I made this username when I was 12 and never looked back. Neither should you.</p>
+<p align="left">I made this username when I was 12 and never looked back. Neither should you.<br><br>Things I'm doing right now:<br><br>I'm from California, but I'm currently studying at the University of Chicago.<br>
+
+Things I'm busy doing:
+
+- Running the [Code To Grow Foundation](codetogrow.org)
+- Studying at the [University of Chicago](uchicago.edu)
+- Procrastinating sending important emails
+
 
 ###
 
@@ -31,6 +38,8 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetbrains/jetbrains-original.svg" height="40" alt="jetbrains logo"  />
 </div>
+
+###
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=AwesomeCoder412412&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
